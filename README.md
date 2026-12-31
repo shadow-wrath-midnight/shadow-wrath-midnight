@@ -12,8 +12,7 @@ Now I'm looking to pursue a career in data science and programming.
 - I use AI and computers for everything - personal finance, studying new topics, writing songs, writing a fiction book, exercise and diet.
 - I am working on building a small business and expanding my social media presence through programming tutorial videos.
 
-
-<img width="1536" height="1024" alt="Designer4" src="https://github.com/user-attachments/assets/ddb753c0-2f16-48a7-97d1-bc7745cf63b7" />
+<img width="1536" height="1024" alt="Designer2" src="https://github.com/user-attachments/assets/f84bf684-f603-400f-93e6-f4eaf041de07" />
 
 <!--
 **shadow-wrath-midnight/shadow-wrath-midnight** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
