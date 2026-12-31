@@ -1,5 +1,7 @@
 ## Hello World!
 
+<img width="1536" height="1024" alt="Designer4" src="https://github.com/user-attachments/assets/ddb753c0-2f16-48a7-97d1-bc7745cf63b7" />
+
 I'm Sean, a quant at heart. I excelled in school where I studied Finance and Business Management.
 I learned all sorts of stuff in computer science and programming in hopes of starting a hedge fund or at least being a successful day trader / investor.
 I've moved past my introverted personality that was holding me back.
